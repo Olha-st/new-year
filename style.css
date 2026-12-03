@@ -1,0 +1,184 @@
+@font-face {
+  font-family: "Nunito";
+  src: url("fonts/Nunito.ttf") format("truetype");
+  font-weight: 200 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("fonts/CormorantGaramond.ttf") format("truetype");
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Nunito", sans-serif;
+  line-height: 1.6;
+  color: #f5f3ed;
+  background: linear-gradient(#071629, #14374c);
+}
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+section {
+  margin-bottom: 36px;
+}
+
+h1, h2 {
+  font-family: "Cormorant Garamond", serif;
+  color: #f4d48a;
+  line-height: 1.15;
+}
+
+h1 {
+  font-size: 48px;
+}
+
+h2 {
+  font-size: 36px;
+}
+
+a {
+  color: #f4d48a;
+}
+
+.hero {
+  padding: 48px 24px;
+  text-align: center;
+  border-radius: 16px;
+
+  background-image:
+    linear-gradient(
+      rgba(4, 15, 30, 0.78),
+      rgba(4, 15, 30, 0.78)
+    ),
+    url("images/tree.png");
+
+  background-size: cover;
+  background-position: center;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  list-style: none;
+  margin: 0;
+  padding: 16px;
+}
+
+nav a {
+  display: block;
+  padding: 10px 16px;
+  border-radius: 8px;
+  background-color: #f4d48a;
+  color: #10283e;
+  text-decoration: none;
+}
+
+nav a:hover {
+  background-color: #fff0c5;
+}
+
+a:focus-visible {
+  outline: 2px solid #f4d48a;
+  outline-offset: 3px;
+}
+
+footer {
+  padding: 20px;
+  text-align: center;
+}
+
+.photos {
+  display: flex;
+  gap: 16px;
+}
+
+.photos figure {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+}
+
+.photos a {
+  display: block;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.photos img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+figcaption {
+  margin-top: 8px;
+}
+
+audio, video {
+  display: block;
+  width: 100%;
+  margin: 12px 0;
+}
+
+audio {
+  max-width: 480px;
+}
+
+video {
+  max-width: 720px;
+  height: auto;
+}
+
+@media (max-width: 600px) {
+  .photos {
+    flex-direction: column;
+  }
+
+  h1 {
+    font-size: 36px;
+  }
+}
+
+.photos img {
+  transition: transform 0.4s;
+}
+
+.photos a:hover img {
+  transform: scale(1.04);
+}
+
+.intro {
+  transition: color 0.3s;
+}
+
+.intro:hover {
+  color: #f4d48a;
+}
+
+.hero h1 {
+  animation: greeting-appear 1.5s;
+}
+
+@keyframes greeting-appear {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

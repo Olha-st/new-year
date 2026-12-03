@@ -1,0 +1,301 @@
+﻿ПРАКТИЧНА РОБОТА
+СТВОРЕННЯ НОВОРІЧНОЇ ВЕБСТОРІНКИ
+Для студентів 1 курсу коледжу
+
+Створіть односторінкову листівку «З Новим 2027 роком». Разом із викладачем підготуйте привітання, галерею та мультимедіа. Потім самостійно змініть зміст і доповніть листівку. Для спільної частини можна використати першу пару, для самостійної — наступну.
+
+У роботі ви повторите структуру HTML, заголовки, абзаци, списки, посилання, зображення, CSS, наведення курсора, анімацію, аудіо та відео.
+
+1. ПІДГОТУЙТЕ ПАПКУ
+
+Розпакуйте матеріали. У папці new-year-materials створіть index.html і style.css. Папки images, fonts та media залиште всередині неї. Використані нижче шляхи розраховані на таке розташування файлів.
+
+images/tree.png — зимова ялинка, її використаємо також як фон привітання;
+images/ornaments.png — новорічні прикраси;
+fonts/Nunito.ttf — шрифт основного тексту;
+fonts/CormorantGaramond.ttf — шрифт заголовків;
+media/new-year.mp3 — мелодія дзвіночків тривалістю 20 секунд;
+media/new-year.mp4 — ролик із двох ілюстрацій з тією самою мелодією.
+
+2. СТВОРІТЬ СТОРІНКУ ТА МЕНЮ
+
+Перенесіть код у index.html. Збережіть файл у UTF-8. Замість коментаря <!-- CONTENT --> на наступних кроках послідовно вставте чотири блоки <section>. У підвалі впишіть своє ім’я та групу.
+
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Новорічна листівка 2027</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav aria-label="Основне меню">
+      <ul>
+        <li><a href="#greeting">Привітання</a></li>
+        <li><a href="#gallery">Галерея</a></li>
+        <li><a href="#media">Музика і відео</a></li>
+        <li><a href="#wishes">Побажання</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- CONTENT -->
+  </main>
+
+  <footer>
+    <p>Листівку створив студент або студентка групи ...</p>
+    <p><a href="#greeting">Повернутися до привітання</a></p>
+  </footer>
+</body>
+</html>
+
+<section> об’єднує матеріал однієї теми. Атрибут id задає унікальне ім’я розділу. Посилання href="#gallery" переводить до елемента з id="gallery" на цій самій сторінці. Для одного розділу й одного посилання використовуйте однакове написання імені.
+
+3. ДОДАЙТЕ ПРИВІТАННЯ
+
+Усередину <main> вставте блок.
+
+<section id="greeting" class="hero">
+  <h1>З Новим 2027 роком!</h1>
+  <p class="intro">Нехай цей рік принесе радість і теплі зустрічі.</p>
+  <p>Бажаємо <strong>миру та добрих новин</strong>,
+    а ще — часу для <em>маленьких щоденних радощів</em>.</p>
+</section>
+
+<h1> містить головний заголовок сторінки, <p> — абзац. <strong> позначає важливий фрагмент, а <em> додає смисловий наголос. Атрибути class="hero" і class="intro" дають назви класів для оформлення в CSS. Крапку перед ім’ям класу пишуть у CSS, наприклад .intro.
+
+4. СТВОРІТЬ ГАЛЕРЕЮ
+
+Після привітання, перед </main>, вставте блок.
+
+<section id="gallery">
+  <h2>Зимовий настрій</h2>
+  <div class="photos">
+    <figure>
+      <a href="images/tree.png">
+        <img src="images/tree.png" alt="Засніжена ялинка із золотими вогниками">
+      </a>
+      <figcaption>Ялинка у вечірньому світлі.</figcaption>
+    </figure>
+    <figure>
+      <a href="images/ornaments.png">
+        <img src="images/ornaments.png" alt="Золоті кульки біля синього подарунка">
+      </a>
+      <figcaption>Святкові прикраси й подарунок.</figcaption>
+    </figure>
+  </div>
+  <p>Натисніть на фото, щоб відкрити його повністю.
+    Поверніться до листівки кнопкою браузера «Назад».</p>
+</section>
+
+<div class="photos"> об’єднує фото для спільного розташування. <figure> об’єднує фото з його підписом, а <figcaption> містить видимий підпис. <img> показує зображення. src вказує шлях до файла, alt коротко описує його зміст. Тег <a> навколо зображення перетворює його на посилання. Тут натискання відкриє повний файл фото.
+
+5. ДОДАЙТЕ АУДІО ТА ВІДЕО
+
+Після галереї, перед </main>, вставте блок.
+
+<section id="media">
+  <h2>Святкова музика і відео</h2>
+  <h3>Зимові дзвіночки</h3>
+  <audio controls preload="metadata">
+    <source src="media/new-year.mp3" type="audio/mpeg">
+    Ваш браузер не підтримує аудіо.
+  </audio>
+  <p>Коротка інструментальна мелодія дзвіночків.</p>
+
+  <h3>Новорічний настрій</h3>
+  <video controls preload="metadata" poster="images/tree.png">
+    <source src="media/new-year.mp4" type="video/mp4">
+    Ваш браузер не підтримує відео.
+  </video>
+  <p>У ролику — засніжена ялинка й золоті прикраси
+    під мелодію дзвіночків.</p>
+</section>
+
+<audio> створює аудіопрогравач, а <video> — відеопрогравач. controls показує кнопки керування. У <source> зазначено шлях до файла й формат. Атрибут poster у відео задає зображення до запуску відтворення. Аудіо та відео мають закривальні теги, <source> — без закривального тега. Запускайте кожен програвач його кнопкою.
+
+6. НАПИШІТЬ ПОБАЖАННЯ
+
+Після мультимедіа, перед </main>, вставте блок.
+
+<section id="wishes">
+  <h2>Мої побажання на новий рік</h2>
+  <ul>
+    <li>Знайти час для близьких.</li>
+    <li>Навчитися чогось нового.</li>
+    <li>Частіше помічати добрі моменти.</li>
+  </ul>
+</section>
+
+<h2> починає розділ, <h3> — підрозділ усередині нього. <ul> створює маркований список, а <li> — один пункт. У результаті всі чотири розділи мають бути всередині одного <main>.
+
+7. ПІДКЛЮЧІТЬ ШРИФТИ Й ОФОРМІТЬ СТОРІНКУ
+
+Перенесіть код у style.css. Після збереження обох файлів оновіть сторінку в браузері.
+
+@font-face {
+  font-family: "Nunito";
+  src: url("fonts/Nunito.ttf") format("truetype");
+  font-weight: 200 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("fonts/CormorantGaramond.ttf") format("truetype");
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Nunito", sans-serif;
+  line-height: 1.6;
+  color: #f5f3ed;
+  background: linear-gradient(#071629, #14374c);
+}
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+section {
+  margin-bottom: 36px;
+}
+
+h1, h2 {
+  font-family: "Cormorant Garamond", serif;
+  color: #f4d48a;
+  line-height: 1.15;
+}
+
+h1 { font-size: 48px; }
+h2 { font-size: 36px; }
+a { color: #f4d48a; }
+
+.hero {
+  padding: 48px 24px;
+  text-align: center;
+  border-radius: 16px;
+  background-image:
+    linear-gradient(rgba(4, 15, 30, 0.78), rgba(4, 15, 30, 0.78)),
+    url("images/tree.png");
+  background-size: cover;
+  background-position: center;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  list-style: none;
+  margin: 0;
+  padding: 16px;
+}
+
+nav a {
+  display: block;
+  padding: 10px 16px;
+  border-radius: 8px;
+  background-color: #f4d48a;
+  color: #10283e;
+  text-decoration: none;
+}
+
+nav a:hover { background-color: #fff0c5; }
+a:focus-visible { outline: 2px solid #f4d48a; outline-offset: 3px; }
+
+.photos {
+  display: flex;
+  gap: 16px;
+}
+
+.photos figure {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+}
+
+.photos a {
+  display: block;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.photos img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+figcaption { margin-top: 8px; }
+audio, video { display: block; width: 100%; margin: 12px 0; }
+audio { max-width: 480px; }
+video { max-width: 720px; height: auto; }
+footer { padding: 20px; text-align: center; }
+
+@media (max-width: 600px) {
+  .photos { flex-direction: column; }
+  h1 { font-size: 36px; }
+}
+
+@font-face підключає шрифт із папки fonts. font-family призначає шрифт елементу. Значення sans-serif і serif задають запасні шрифти. Обрані шрифти містять українські літери.
+
+У CSS назва перед фігурними дужками називається селектором. Наприклад, nav a вибирає посилання всередині <nav>. Властивість і значення розділяють двокрапкою, а запис завершують крапкою з комою.
+
+linear-gradient створює плавний перехід між кольорами. У .hero поверх фото є напівпрозорий темний шар rgba, щоб текст читався. background-size: cover заповнює фон, за потреби обрізаючи його краї.
+
+margin задає зовнішній відступ, padding — внутрішній. max-width обмежує ширину основного вмісту. margin: 0 auto розташовує його посередині, коли є вільне місце з боків.
+
+display: flex розташовує пункти меню та фото в ряд. gap задає проміжок. flex: 1 ділить ширину між фото, а min-width: 0 дозволяє блокам звужуватися. aspect-ratio: 4 / 3 задає однакові пропорції фото, object-fit: cover заповнює їхні рамки без спотворення. @media за ширини до 600 px ставить фото одне під одним.
+
+8. ДОДАЙТЕ НАВЕДЕННЯ ТА АНІМАЦІЮ
+
+Додайте код у кінець style.css.
+
+.photos img {
+  transition: transform 0.4s;
+}
+
+.photos a:hover img {
+  transform: scale(1.04);
+}
+
+.intro {
+  transition: color 0.3s;
+}
+
+.intro:hover {
+  color: #f4d48a;
+}
+
+.hero h1 {
+  animation: greeting-appear 1.5s;
+}
+
+@keyframes greeting-appear {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+:hover спрацьовує під час наведення курсора. transition робить зміну плавною. scale(1.04) трохи збільшує фото, а overflow: hidden у попередньому коді приховує частини, що виходять за рамку. @keyframes описує початок і кінець анімації. Заголовок з’являється за 1,5 секунди після завантаження сторінки. Щоб побачити анімацію ще раз, оновіть сторінку.
+
+9. САМОСТІЙНО ДОПОВНІТЬ ЛИСТІВКУ
+
+Напишіть власне привітання й п’ять побажань. Змініть один колір кнопок меню. Додайте третє зображення у папку images, скопіюйте один блок <figure> всередині .photos і змініть у ньому href, src, alt та підпис. Укажіть автора або джерело доданого зображення. Змініть тривалість анімації та перевірте результат. У підвалі мають бути ваше ім’я та група.
+
+Додатково за бажанням винесіть галерею в gallery.html. На новій сторінці додайте структуру HTML і підключення style.css. Скопіюйте блок <section id="gallery">, а з головної приберіть його після успішної перевірки. На головній змініть посилання на gallery.html. У меню gallery.html посилайтеся на index.html#greeting, gallery.html, index.html#media та index.html#wishes.
+
+10. ПЕРЕВІРТЕ ТА ЗДАЙТЕ РОБОТУ
+
+Перевірте всі пункти меню, відкривання зображень і повернення назад, ефекти наведення, анімацію після оновлення, запуск і паузу аудіо та відео. Звузьте вікно: фото мають стати одне під одним, а відео — вміщуватися на сторінці. Пройдіть посилання клавішею Tab і відкрийте вибране клавішею Enter.
+
+Збережіть index.html, style.css та папки images, fonts, media в одному ZIP-архіві. Якщо створили gallery.html, включіть і його. Після розпакування ще раз відкрийте index.html і повторіть перевірку.

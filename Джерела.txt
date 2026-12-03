@@ -1,0 +1,23 @@
+Матеріали для навчальної новорічної вебсторінки
+
+Зображення tree.png та ornaments.png створені вбудованим ImageGen для цього завдання.
+
+Запити до ImageGen
+
+tree.png
+Use case: photorealistic-natural. Asset type: landscape illustration for a first-year college New Year greeting webpage. Primary request: a beautiful snowy outdoor evergreen tree decorated with warm golden fairy lights and tasteful gold ornaments, winter twilight, deep navy blue sky, softly falling snow, serene festive atmosphere. Style: realistic editorial photograph, refined natural lighting, landscape 16:9 composition, main tree fully visible, no people. No text, no lettering, no logos, no watermark.
+
+ornaments.png
+Use case: photorealistic-natural. Asset type: landscape photo for a first-year college New Year greeting webpage gallery, visually paired with navy and gold winter colors. Primary request: close-up still life of delicate golden glass ornaments and pine branches on a dark blue cloth, tiny warm golden fairy lights, one wrapped navy blue present with gold ribbon, soft warm light, calm festive New Year mood. Realistic editorial photograph, landscape 16:9 composition, no people. No text, no lettering, no logos, no watermark.
+
+new-year.mp3
+Нова інструментальна мелодія «Зимові дзвіночки», синтезована програмно для цього завдання. Без вокалу. Тривалість 20 секунд.
+
+new-year.mp4
+Ролик із двох згенерованих ілюстрацій із плавним наближенням і переходом. Музика відповідає файлу new-year.mp3. Тривалість 20 секунд.
+
+Шрифти
+Nunito — https://fonts.google.com/specimen/Nunito
+Cormorant Garamond — https://fonts.google.com/specimen/Cormorant+Garamond
+Файли завантажені з офіційного репозиторію https://github.com/google/fonts
+Тексти ліцензій SIL Open Font License збережені поруч зі шрифтами в папці fonts.
